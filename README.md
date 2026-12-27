@@ -16,16 +16,16 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Production-34D399?labelColor=0B192E" alt="Status: Production">
-  <a href="https://github.com/muhib-karim/universal-android-flasher/releases/latest"><img src="https://img.shields.io/github/v/release/muhib-karim/universal-android-flasher?color=F6B13E&labelColor=0B192E" alt="Latest release"></a>
-  <a href="https://github.com/muhib-karim/universal-android-flasher/releases"><img src="https://img.shields.io/github/downloads/muhib-karim/universal-android-flasher/total?label=Total%20Downloads&color=38BDF8&labelColor=0B192E" alt="Total Downloads"></a>
-  <a href="https://github.com/muhib-karim/universal-android-flasher/releases/latest"><img src="https://img.shields.io/github/downloads/muhib-karim/universal-android-flasher/latest/total?label=Latest%20Downloads&color=34D399&labelColor=0B192E" alt="Latest Release Downloads"></a>
-  <a href="https://github.com/muhib-karim/universal-android-flasher/stargazers"><img src="https://img.shields.io/github/stars/muhib-karim/universal-android-flasher?color=F6B13E&labelColor=0B192E" alt="GitHub Stars"></a>
+  <a href="https://github.com/muhib-karim/universal-android-flasher/releases/latest"><img src="docs/badge-release.svg" alt="Latest release"></a>
+  <a href="https://github.com/muhib-karim/universal-android-flasher/releases"><img src="docs/badge-downloads.svg" alt="Total Downloads"></a>
+  <a href="https://github.com/muhib-karim/universal-android-flasher/releases/latest"><img src="docs/badge-latest-downloads.svg" alt="Latest Release Downloads"></a>
+  <a href="https://github.com/muhib-karim/universal-android-flasher/stargazers"><img src="docs/badge-stars.svg" alt="GitHub Stars"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/ci.yml"><img src="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/pages.yml"><img src="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/pages.yml/badge.svg" alt="WebUSB Site"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/e2e-user-agents.yml"><img src="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/e2e-user-agents.yml/badge.svg" alt="Cloud End-User Agent QA"></a>
   <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/Hardware_Verified-Galaxy_S10%2B_(beyond2lte)-0E7A48?labelColor=0B192E" alt="Hardware Verified: Galaxy S10+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/muhib-karim/universal-android-flasher?labelColor=0B192E" alt="License: Apache-2.0"></a>
-  <a href="https://github.com/muhib-karim/universal-android-flasher/network/members"><img src="https://img.shields.io/github/forks/muhib-karim/universal-android-flasher?style=for-the-badge&color=38BDF8&label=Forks" alt="GitHub Forks"></a>
+  <a href="LICENSE"><img src="docs/badge-license.svg" alt="License: Apache-2.0"></a>
+  <a href="https://github.com/muhib-karim/universal-android-flasher/network/members"><img src="docs/badge-forks.svg" alt="GitHub Forks"></a>
   <a href="https://buymeacoffee.com/muhib.karim"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E" alt="Buy Me a Coffee"></a>
 </p>
 
