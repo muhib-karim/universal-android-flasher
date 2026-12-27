@@ -1,0 +1,8 @@
+{
+  "id": "dev.muhibkarim.samsungotg.app",
+  "url": "https://github.com/muhib-karim/universal-android-flasher",
+  "author": "muhib-karim",
+  "name": "Universal Android Flasher",
+  "preferredApkIndex": 0,
+  "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"excludeFromInstalled\":false,\"supportIncludePrereleases\":false,\"apkFilterRegEx\":\"universal-android-flasher-v.*\\\\.apk$\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Universal Android Flasher\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Open-source phone-to-phone USB OTG & browser WebUSB Android OS installer (Samsung Odin/LOKE, Sparse Fastboot, ADB Sideload, 638+ phones, 56 OEMs, 15 OS ecosystems).\"}"
+}

@@ -30,7 +30,18 @@
 </p>
 
 <p align="center">
+  <b>Every release ships everywhere — automatically.</b><br/>
+  <a href="https://muhib-karim.github.io/universal-android-flasher/obtainium.json"><img src="https://img.shields.io/badge/Obtainium-live-22C58B?style=for-the-badge&labelColor=0B192E" alt="Obtainium live config"></a>
+  <a href="https://komistore.app/"><img src="https://img.shields.io/badge/Komi%20Store-discoverable-F6B13E?style=for-the-badge&labelColor=0B192E" alt="Komi Store"></a>
+  <a href="docs/DISTRIBUTION.md"><img src="https://img.shields.io/badge/F--Droid-auto%20MR-22C58B?style=for-the-badge&labelColor=0B192E" alt="F-Droid auto MR"></a>
+  <a href="docs/DISTRIBUTION.md"><img src="https://img.shields.io/badge/IzzyOnDroid-auto%20request-F6B13E?style=for-the-badge&labelColor=0B192E" alt="IzzyOnDroid auto request"></a>
+  <a href="https://muhib-karim.github.io/universal-android-flasher/stores.json"><img src="https://img.shields.io/badge/Channels-stores.json-38BDF8?style=for-the-badge&labelColor=0B192E" alt="stores.json"></a>
+  <a href="docs/DISTRIBUTION.md"><img src="https://img.shields.io/badge/Rule-tag%20push%20%E2%86%92%20every%20store-F59E0B?style=for-the-badge&labelColor=0B192E" alt="Distribution rule"></a>
+</p>
+
+<p align="center">
   <a href="#install--choose-your-mode"><b>Install</b></a> ·
+  <a href="#store-distribution"><b>Stores</b></a> ·
   <a href="#4-step-zero-brick-flashing-workflow"><b>Workflow</b></a> ·
   <a href="#15-official-os-ecosystems--universal-treble-gsi-638-phones--56-oems"><b>OS Ecosystems</b></a> ·
   <a href="#verified-real-world-hardware-test"><b>Hardware Test</b></a> ·
@@ -60,6 +71,25 @@ Flash any unlockable Android device using either mode — both share the same ve
 | :--- | :--- | :--- |
 | **Android OTG App (`.apk`)** | **Phone-to-Phone over USB-C OTG (`~1.35 MB` R8-Shrunk)** — System Dark Mode, native Device Explorer (`638+` phones), 4-stream parallel HTTP Range + single-pass inline SHA-256 downloads, `<15ms` Sharded Edge Catalog, Sparse Fastboot, pipelined read-ahead Sideload, Shizuku auto USB-C host switching, SAF Download Folder, 4-language i18n, & automatic SHA-256 in-app updates. | **[Download Signed APK (`v2.2.2`)](https://github.com/muhib-karim/universal-android-flasher/releases/latest)** |
 | **Web Flasher + Explorer (WebUSB)** | **Zero App Install** directly in Chrome, Edge, or Brave — includes the **Instant Universal Device Explorer (638+ phones)**, browser **OPFS zero-RAM streaming cache**, Sparse Fastboot, Samsung Odin, pipelined Sideload, live `% · MB/s · ETA`, & MindTheGapps. | **[Launch Live WebUSB Site](https://muhib-karim.github.io/universal-android-flasher/)** |
+
+---
+
+<a id="store-distribution"></a>
+## Store Distribution — Every Release, Everywhere, Automatically
+
+Every `v*` tag push builds and `apksigner` verifies the signed APK, computes `.apk.sha256`, publishes GitHub Releases, and then runs the `publish-stores` job (`scripts/publish_stores.py`) to fan the release out to every channel CI can reach. The machine-readable registry is [`apps/web-flasher/public/stores.json`](apps/web-flasher/public/stores.json), rendered on the [WebUSB site](https://muhib-karim.github.io/universal-android-flasher/#stores); the full rule and channel matrix live in [`docs/DISTRIBUTION.md`](docs/DISTRIBUTION.md).
+
+| Channel | Status | How it ships |
+| --- | :---: | --- |
+| **GitHub Releases** | Live | Signed APK + `.apk.sha256` + changelog notes on every `v*` tag |
+| **GitHub Pages · WebUSB PWA** | Live | Zero-install browser WebUSB flasher + `stores.json` + `obtainium.json` |
+| **Obtainium** | Live | [`obtainium.json`](https://muhib-karim.github.io/universal-android-flasher/obtainium.json) tracks `universal-android-flasher-v*.apk` automatically |
+| **Komi Store** | Live / discoverable | Indexed from GitHub Releases (named APK + SHA-256 + topics); no upload API needed |
+| **F-Droid** | Auto-MR on secret | [`packaging/fdroid/dev.muhibkarim.samsungotg.app.yml`](packaging/fdroid/dev.muhibkarim.samsungotg.app.yml) + fastlane metadata; opens a GitLab MR when `FDROID_GITLAB_TOKEN` exists |
+| **IzzyOnDroid** | Auto-request on secret | Opens a Codeberg inclusion issue when `CODEBERG_TOKEN` exists; updates then track GitHub Releases |
+| **Google Play · Amazon Appstore · Samsung Galaxy Store · Huawei AppGallery** | Manual console | Reported as `manual` in every distribution report until vendor console onboarding completes |
+
+> **Morphe note:** [Morphe](https://morphe.software/) is an Android bytecode patcher for YouTube/Reddit and distributes patch bundles (`.mpp`) as Morphe Manager sources — it is not an APK store, so standalone APKs cannot be published there.
 
 ---
 

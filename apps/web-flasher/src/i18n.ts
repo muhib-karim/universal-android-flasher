@@ -62,6 +62,18 @@ export interface WebStrings {
   linkTestedDevices: string;
   linkLicense: string;
   linkGithubRepo: string;
+  distributionBannerLabel: string;
+  distributionBannerTitle: string;
+  distributionSeeChannels: string;
+  storesTitle: string;
+  storesLead: string;
+  storeStatusLive: string;
+  storeStatusAuto: string;
+  storeStatusManual: string;
+  storesRuleNote: string;
+  storesMorpheNote: string;
+  storeOpenLink: string;
+  storeSecretLabel: string;
   advancedSummary: string;
   cancel: string;
   eraseAndInstallBtn: string;
@@ -140,6 +152,18 @@ const EN: WebStrings = {
   linkTestedDevices: "Tested Devices",
   linkLicense: "License",
   linkGithubRepo: "GitHub Repo",
+  distributionBannerLabel: "Release distribution",
+  distributionBannerTitle: "Every release ships everywhere — automatically.",
+  distributionSeeChannels: "See every channel",
+  storesTitle: "Store distribution — every release, everywhere",
+  storesLead: "Every v* tag push builds the signed APK and runs publish-stores to fan the release out across every store, feed, and package channel CI can reach.",
+  storeStatusLive: "Live",
+  storeStatusAuto: "Auto on secret",
+  storeStatusManual: "Manual console",
+  storesRuleNote: "Zero-gate channels publish from the tag push itself; token-gated channels submit automatically when their GitHub secret exists. A release is not complete until publish-stores is green.",
+  storesMorpheNote: "Morphe is a bytecode patcher for YouTube/Reddit, not an APK store — its distribution is limited to patch bundles (.mpp) added via morphe.software/add-source.",
+  storeOpenLink: "Open channel",
+  storeSecretLabel: "Secret",
   advancedSummary: "Advanced Tools, PIT Inspector & Protocol Logs",
   cancel: "Cancel",
   eraseAndInstallBtn: "I Understand — Erase & Install",
@@ -218,6 +242,18 @@ const AR: WebStrings = {
   linkTestedDevices: "الأجهزة المختبرة",
   linkLicense: "الترخيص",
   linkGithubRepo: "مستودع GitHub",
+  distributionBannerLabel: "نشر الإصدارات",
+  distributionBannerTitle: "كل إصدار يُنشر في كل مكان — تلقائياً.",
+  distributionSeeChannels: "عرض جميع القنوات",
+  storesTitle: "توزيع المتاجر — كل إصدار، في كل مكان",
+  storesLead: "كل دفع وسم v* يبني ملف APK الموقّع ويشغّل publish-stores لنشر الإصدار عبر كل متجر وقناة حزم يمكن لـ CI الوصول إليها.",
+  storeStatusLive: "مباشر",
+  storeStatusAuto: "تلقائي بالسر",
+  storeStatusManual: "لوحة يدوية",
+  storesRuleNote: "القنوات المفتوحة تُنشر من دفع الوسم مباشرة؛ والقنوات المحمية برمز تُرسل تلقائياً عند وجود سر GitHub الخاص بها. لا يكتمل الإصدار حتى تنجح publish-stores.",
+  storesMorpheNote: "Morphe هو باتشر بايت كود لـ YouTube/Reddit وليس متجر APK — توزيعه يقتصر على حزم التعديلات (.mpp) المضافة عبر morphe.software/add-source.",
+  storeOpenLink: "فتح القناة",
+  storeSecretLabel: "السر",
   advancedSummary: "الأدوات المتقدمة، فاحص PIT وسجلات البروتوكول",
   cancel: "إلغاء",
   eraseAndInstallBtn: "أفهم ذلك — مسح وتثبيت",
@@ -296,6 +332,18 @@ const ES: WebStrings = {
   linkTestedDevices: "Dispositivos probados",
   linkLicense: "Licencia",
   linkGithubRepo: "Repositorio GitHub",
+  distributionBannerLabel: "Distribución de versiones",
+  distributionBannerTitle: "Cada versión se publica en todas partes — automáticamente.",
+  distributionSeeChannels: "Ver todos los canales",
+  storesTitle: "Distribución en tiendas — cada versión, en todas partes",
+  storesLead: "Cada push de etiqueta v* construye el APK firmado y ejecuta publish-stores para repartir la versión por cada tienda, feed y canal de paquetes que CI pueda alcanzar.",
+  storeStatusLive: "Activo",
+  storeStatusAuto: "Auto con secreto",
+  storeStatusManual: "Consola manual",
+  storesRuleNote: "Los canales abiertos publican desde el propio push de etiqueta; los canales con token se envían automáticamente cuando existe su secreto de GitHub. Una versión no está completa hasta que publish-stores está en verde.",
+  storesMorpheNote: "Morphe es un parcheador de bytecode para YouTube/Reddit, no una tienda de APK — su distribución se limita a paquetes de parches (.mpp) añadidos vía morphe.software/add-source.",
+  storeOpenLink: "Abrir canal",
+  storeSecretLabel: "Secreto",
   advancedSummary: "Herramientas Avanzadas, Inspector PIT y Registros",
   cancel: "Cancelar",
   eraseAndInstallBtn: "Entiendo — Borrar e Instalar",
@@ -374,6 +422,18 @@ const JA: WebStrings = {
   linkTestedDevices: "検証済み端末",
   linkLicense: "ライセンス",
   linkGithubRepo: "GitHub リポジトリ",
+  distributionBannerLabel: "リリース配布",
+  distributionBannerTitle: "すべてのリリースを、あらゆる場所へ自動配信。",
+  distributionSeeChannels: "すべてのチャネルを見る",
+  storesTitle: "ストア配信 — すべてのリリースを、あらゆる場所へ",
+  storesLead: "v* タグをプッシュするたびに署名済み APK をビルドし、publish-stores が CI の届くすべてのストア・フィード・パッケージチャネルへ展開します。",
+  storeStatusLive: "公開中",
+  storeStatusAuto: "シークレットで自動",
+  storeStatusManual: "手動コンソール",
+  storesRuleNote: "ゼロゲートのチャネルはタグプッシュ時に公開され、トークンが必要なチャネルは GitHub シークレットが設定され次第自動申請されます。publish-stores がグリーンになるまでリリースは完了しません。",
+  storesMorpheNote: "Morphe は YouTube/Reddit 向けのバイトコードパッチャーであり APK ストアではありません — 配布は morphe.software/add-source で追加するパッチバンドル (.mpp) に限られます。",
+  storeOpenLink: "チャネルを開く",
+  storeSecretLabel: "シークレット",
   advancedSummary: "高度なツール・PITインスペクター・プロトコルログ",
   cancel: "キャンセル",
   eraseAndInstallBtn: "理解しました — 消去してインストール",

@@ -1,0 +1,39 @@
+name: Publish Stores
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to (re)publish to every store"
+        required: true
+        default: "v2.2.2"
+
+permissions:
+  contents: read
+
+jobs:
+  publish-stores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fan out release to all stores
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          FDROID_GITLAB_TOKEN: ${{ secrets.FDROID_GITLAB_TOKEN }}
+          CODEBERG_TOKEN: ${{ secrets.CODEBERG_TOKEN }}
+        run: |
+          python3 scripts/publish_stores.py \
+            --tag "${{ inputs.tag }}" \
+            --verify-release \
+            --summary "$GITHUB_STEP_SUMMARY"
+      - name: Upload distribution report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: distribution-report
+          path: distribution-report.json

@@ -1,0 +1,35 @@
+Categories:
+  - System
+License: Apache-2.0
+AuthorName: Muhib Karim
+SourceCode: https://github.com/muhib-karim/universal-android-flasher
+IssueTracker: https://github.com/muhib-karim/universal-android-flasher/issues
+Changelog: https://github.com/muhib-karim/universal-android-flasher/blob/main/CHANGELOG.md
+WebSite: https://muhib-karim.github.io/universal-android-flasher/
+
+AutoName: Universal Android Flasher
+Summary: Phone-to-phone USB OTG & WebUSB Android OS installer
+Description: |-
+  Open-source Android OS installer supporting Samsung Odin/LOKE, multi-partition
+  Sparse Fastboot, and pipelined ADB Sideload. Includes SHA-256 verified
+  downloads, anti-rollback and regional safety guards, a 638-phone device
+  explorer, 4-language UI (en, ar, es, ja), and a matching browser WebUSB PWA.
+
+RepoType: git
+Repo: https://github.com/muhib-karim/universal-android-flasher.git
+Binaries: https://github.com/muhib-karim/universal-android-flasher/releases/download/v%v/universal-android-flasher-v%v.apk
+
+Builds:
+  - versionName: 2.2.2
+    versionCode: 31
+    commit: v2.2.2
+    subdir: android
+    gradle:
+      - yes
+    output: app/build/outputs/apk/release/app-release-unsigned.apk
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+UpdateCheckData: ^v([0-9]+\.[0-9]+\.[0-9]+)$
+CurrentVersion: 2.2.2
+CurrentVersionCode: 31

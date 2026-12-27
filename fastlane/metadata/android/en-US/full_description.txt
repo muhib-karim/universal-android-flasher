@@ -1,0 +1,8 @@
+Universal Android Flasher is an open-source, phone-to-phone USB OTG and browser WebUSB Android OS installer for Samsung Odin/LOKE, multi-partition Sparse Fastboot, and Recovery ADB Sideload.
+
+Features:
+- SHA-256 verified downloads and anti-rollback / regional safety guards
+- 638+ phone device explorer across 56 OEMs and 15 live OS ecosystems (2,722+ builds)
+- System Dark Mode, en/ar/es/ja UI, and permanent-key in-place updates
+- Matching browser WebUSB PWA at https://muhib-karim.github.io/universal-android-flasher/
+- Signed APK by Muhib Karim under Apache-2.0 with mandatory attribution

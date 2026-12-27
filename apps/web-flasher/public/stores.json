@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "appId": "dev.muhibkarim.samsungotg.app",
+  "version": "2.2.2",
+  "headline": "Every release ships everywhere — automatically.",
+  "lead": "Every v* tag push builds the signed APK and runs publish-stores to fan it out across every store, feed, and package channel CI can reach.",
+  "rule": "Zero-gate channels publish from the tag push itself; token-gated channels submit automatically when their repository secret exists; manual vendor consoles are reported in the run summary. A release is not complete until publish-stores is green.",
+  "obtainiumConfig": "obtainium.json",
+  "stores": [
+    {
+      "id": "github-releases",
+      "name": "GitHub Releases",
+      "platforms": "Android",
+      "tier": "zero-gate",
+      "status": "live",
+      "mode": "Published on tag push",
+      "url": "https://github.com/muhib-karim/universal-android-flasher/releases/latest",
+      "note": "Signed R8 release APK (APK Signature Scheme v2/v3 verified) plus .apk.sha256 — the source of truth every other channel pulls from."
+    },
+    {
+      "id": "github-pages",
+      "name": "GitHub Pages · WebUSB PWA",
+      "platforms": "Browser (Chrome · Edge · Brave)",
+      "tier": "zero-gate",
+      "status": "live",
+      "mode": "Deployed from main",
+      "url": "https://muhib-karim.github.io/universal-android-flasher/",
+      "note": "Zero-install browser WebUSB flasher with OPFS zero-RAM cache, live catalog, stores.json, and obtainium.json."
+    },
+    {
+      "id": "obtainium",
+      "name": "Obtainium",
+      "platforms": "Android",
+      "tier": "zero-gate",
+      "status": "live",
+      "mode": "GitHub Releases auto-update",
+      "url": "https://muhib-karim.github.io/universal-android-flasher/obtainium.json",
+      "note": "Add obtainium.json once (or the repo URL) and Obtainium tracks universal-android-flasher-v*.apk on every release."
+    },
+    {
+      "id": "komi",
+      "name": "Komi Store",
+      "platforms": "Android · Windows · macOS · Linux",
+      "tier": "zero-gate",
+      "status": "live",
+      "mode": "Indexed from GitHub Releases",
+      "url": "https://komistore.app/",
+      "note": "Komi's daily discovery indexes GitHub releases with installable binaries. Named APK + SHA-256 assets and Android/Obtainium/F-Droid topics keep it discoverable; no upload API needed."
+    },
+    {
+      "id": "fdroid",
+      "name": "F-Droid",
+      "platforms": "Android",
+      "tier": "auto-secret",
+      "status": "auto-on-secret",
+      "mode": "Recipe in repo + auto MR to fdroiddata",
+      "secret": "FDROID_GITLAB_TOKEN",
+      "url": "https://f-droid.org/",
+      "note": "packaging/fdroid/dev.muhibkarim.samsungotg.app.yml opens a GitLab MR automatically when FDROID_GITLAB_TOKEN is set."
+    },
+    {
+      "id": "izzyondroid",
+      "name": "IzzyOnDroid",
+      "platforms": "Android",
+      "tier": "auto-secret",
+      "status": "auto-on-secret",
+      "mode": "Auto inclusion request · GitHub release tracking",
+      "secret": "CODEBERG_TOKEN",
+      "url": "https://apt.izzysoft.de/fdroid/",
+      "note": "An inclusion issue opens automatically on Codeberg IzzyOnDroid/repodata when CODEBERG_TOKEN is set; updates then track GitHub Releases."
+    },
+    {
+      "id": "google-play",
+      "name": "Google Play",
+      "platforms": "Android",
+      "tier": "manual",
+      "status": "manual",
+      "mode": "Play Console (AAB + review)",
+      "url": "https://play.google.com/console",
+      "note": "Requires Play Console developer account and service credentials; reported as manual in every distribution report."
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon Appstore",
+      "platforms": "Android · Fire TV",
+      "tier": "manual",
+      "status": "manual",
+      "mode": "Amazon Developer Console",
+      "url": "https://developer.amazon.com/apps-and-games/console",
+      "note": "Requires Amazon Developer Console onboarding and review."
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung Galaxy Store",
+      "platforms": "Android (Galaxy)",
+      "tier": "manual",
+      "status": "manual",
+      "mode": "Galaxy Store Seller Portal",
+      "url": "https://seller.samsungapps.com/",
+      "note": "Requires Galaxy Store Seller Portal onboarding and review."
+    },
+    {
+      "id": "huawei",
+      "name": "Huawei AppGallery",
+      "platforms": "Android",
+      "tier": "manual",
+      "status": "manual",
+      "mode": "AppGallery Connect",
+      "url": "https://developer.huawei.com/consumer/en/appgallery/",
+      "note": "Requires AppGallery Connect onboarding and review."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+v2.2.2: Full Web About localization (en/ar/es/ja), 40px/34px touch-target polish, 360px wrapping fixes, dynamic version User-Agents, independent QA workflow concurrency, and automatic multi-store release distribution.

@@ -261,6 +261,99 @@ a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; t
   text-decoration-color: var(--border-strong);
 }
 
+/* Release Distribution Ribbon & Store Panel */
+.distribution-ribbon {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 9px 14px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--ok-border);
+}
+
+.distribution-led {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--ok);
+  flex: none;
+}
+
+.distribution-ribbon-text {
+  font-size: 12.5px;
+  color: var(--ink);
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.distribution-chips {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--ink-2);
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.distribution-ribbon .small-link {
+  margin-inline-start: auto;
+}
+
+.distribution-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px 20px;
+}
+
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 10px;
+}
+
+.store-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  min-inline-size: 0;
+}
+
+.store-card h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.store-card p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.store-meta {
+  color: var(--ink-muted);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.store-card .small-link {
+  margin-block-start: auto;
+  align-self: flex-start;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
 /* Workspace Tabs & Device Explorer */
 .view-tabs {
   display: grid;
@@ -715,6 +808,8 @@ tr:last-child td { border-bottom: 0; }
   .view-tabs { grid-template-columns: 1fr; }
   .stepper { grid-template-columns: repeat(2, 1fr); }
   .card { padding: 14px 15px; }
+  .distribution-ribbon .small-link { margin-inline-start: 0; }
+  .distribution-panel { padding: 14px 15px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

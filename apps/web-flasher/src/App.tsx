@@ -21,6 +21,7 @@ import {
   type OpfsCacheEntry,
 } from "./usb/opfs.js";
 import { detectLocale, getStrings } from "./i18n.js";
+import { STORE_CHANNELS } from "./stores.js";
 
 const APP_VERSION = "2.2.2";
 const SAME_ORIGIN_CATALOG = "./catalog";
@@ -709,6 +710,22 @@ export function App(): React.ReactElement {
       </header>
 
       <main className="wizard-shell">
+        <aside className="distribution-ribbon" aria-label={t.distributionBannerLabel}>
+          <span className="distribution-led" aria-hidden="true" />
+          <span className="distribution-ribbon-text"><strong>{t.distributionBannerTitle}</strong></span>
+          <span className="distribution-chips">GitHub Releases · Obtainium · Komi Store · F-Droid · IzzyOnDroid</span>
+          <a
+            className="small-link"
+            href="#stores"
+            onClick={(e) => {
+              e.preventDefault();
+              document.getElementById("stores")?.scrollIntoView({ behavior: "smooth", block: "start" });
+            }}
+          >
+            {t.distributionSeeChannels}
+          </a>
+        </aside>
+
         <section className="hero-showcase" aria-label="Universal Android Flasher overview">
           <div className="hero-instrument">
             <div>
@@ -1210,6 +1227,37 @@ export function App(): React.ReactElement {
             </div>
           </section>
         )}
+
+        {/* STORE DISTRIBUTION */}
+        <section className="distribution-panel" id="stores" aria-labelledby="stores-heading">
+          <div className="row-between">
+            <div className="step-head">
+              <span className="badge badge-ok">Auto-distribution</span>
+              <h2 id="stores-heading">{t.storesTitle}</h2>
+            </div>
+            <a className="small-link" href={`${REPO}/blob/main/docs/DISTRIBUTION.md`} target="_blank" rel="noreferrer">docs/DISTRIBUTION.md</a>
+          </div>
+          <p className="muted">{t.storesLead}</p>
+          <div className="store-grid">
+            {STORE_CHANNELS.map((store) => (
+              <article key={store.id} className="store-card">
+                <div className="row-between">
+                  <h3>{store.name}</h3>
+                  <span className={`badge ${store.tier === "zero-gate" ? "badge-ok" : store.tier === "auto-secret" ? "badge-warn" : "badge-muted"} text-xs`}>
+                    {store.tier === "zero-gate" ? t.storeStatusLive : store.tier === "auto-secret" ? t.storeStatusAuto : t.storeStatusManual}
+                  </span>
+                </div>
+                <div className="store-meta mono">
+                  {store.platforms} · {store.mode}{store.secret ? ` · ${t.storeSecretLabel}: ${store.secret}` : ""}
+                </div>
+                <p className="muted">{store.note}</p>
+                <a className="small-link" href={store.url} target="_blank" rel="noreferrer">{t.storeOpenLink} →</a>
+              </article>
+            ))}
+          </div>
+          <p className="muted text-xs">{t.storesRuleNote}</p>
+          <p className="muted text-xs">{t.storesMorpheNote}</p>
+        </section>
 
         {/* ABOUT & LICENSE */}
         <details className="card">

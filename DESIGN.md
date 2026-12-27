@@ -177,10 +177,14 @@ Direct, unembellished hardware operator prose: no exclamation-filled marketing h
 - **Topbar (`topbar`)**: Sticky obsidian bar with machined `UAF` monogram + amber live indicator dot, live USB mode badge, APK release link, and Disconnect trigger.
 - **Device & OS Cards (`device-hero`, `os-card`, `explorer-card`)**: Crisp `1px` bordered panels with tabular build metadata and non-glowing selection outlines.
 - **PIT Partition Inspector (`table-wrap`)**: Scrollable monospace partition matrix (`ID`, `Partition`, `File`, `Capacity` in `MiB` right/tabular aligned).
+- **Release Distribution Ribbon (`distribution-ribbon`)**: Slim emerald-hairline status strip above the hero with a live status LED, one-line `Every release ships everywhere — automatically.` statement, monospace channel summary, and an in-page anchor to the store panel (no external image badges, no hash mutation).
+- **Store Distribution Panel (`distribution-panel`, `store-grid`, `store-card`)**: Hairline-framed panel near the bottom showing every channel as a semantic `<article>` with status-coded badges (emerald `badge-ok` for zero-gate live, amber `badge-warn` for auto-on-secret, muted `badge-muted` for manual vendor consoles), platform/mode telemetry, short note, and channel link. Mirrors `apps/web-flasher/public/stores.json`.
 - **Colophon Footer (`site-footer`)**: Clean bottom strip linking to `https://muhibkarim.me/`, `https://buymeacoffee.com/muhib.karim`, GitHub repo, and Safety & Regions Guide without external `img.shields.io` badge banners.
 
 ## Do's and Don'ts
 
 - Do keep all existing DOM IDs (`#root`, `#dev-build`, `#fw-build`, `#tar-file`, `#confirm-title`) and WebUSB/WASM/OPFS logic untouched.
 - Do use `tabular-nums` for every progress meter, partition size, and latency badge.
+- Do keep the release distribution ribbon, store panel, `stores.json`, `obtainium.json`, and per-locale store strings in sync when a channel changes.
+- Do wrap store metadata and channel chips with `min-inline-size: 0` and `overflow-wrap: anywhere` so `360px` / `200%` text / RTL layouts never overflow.
 - Don't use multi-stop cyan/blue gradients, colored glow box-shadows, emojis in UI chrome, or `shields.io` badge bars.
