@@ -11,6 +11,8 @@ permissions:
 
 jobs:
   release-apk:
+    outputs:
+      tag: ${{ steps.asset.outputs.tag }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -40,6 +42,7 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: gradle :loke-protocol:test :mode-switcher:test :os-catalog:test :app:testDebugUnitTest :app:assembleRelease
       - name: Verify APK signature & compute SHA-256 checksum
+        id: asset
         run: |
           TAG="${GITHUB_REF_NAME}"
           if [[ "$TAG" != v* ]]; then
@@ -47,6 +50,7 @@ jobs:
             TAG="v${VER}"
           fi
           echo "RELEASE_TAG=${TAG}" >> "$GITHUB_ENV"
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
           OUT="android/app/build/outputs/apk/release"
           APK="universal-android-flasher-${TAG}.apk"
           cp "$OUT/app-release.apk" "$OUT/$APK"
@@ -87,10 +91,20 @@ jobs:
               "$OUT/universal-android-flasher-${TAG}.apk" \
               "$OUT/universal-android-flasher-${TAG}.apk.sha256" --clobber
 
+
+  release-preflight:
+    needs: release-apk
+    if: ${{ !contains(needs.release-apk.outputs.tag, '-') }}
+    permissions:
+      contents: read
+    uses: ./.github/workflows/release-preflight.yml
+    with:
+      tag: ${{ needs.release-apk.outputs.tag }}
+
   publish-stores:
     name: Publish Stores
     runs-on: ubuntu-latest
-    needs: release-apk
+    needs: [release-apk, release-preflight]
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
