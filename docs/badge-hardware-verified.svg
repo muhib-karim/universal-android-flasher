@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="20" viewBox="0 0 294 20" role="img" aria-label="Hardware Verified: Galaxy S10+ (beyond2lte)">
+  <title>Hardware Verified: Galaxy S10+ (beyond2lte)</title>
+  <rect width="294" height="20" rx="4" fill="#0E7A48"/>
+  <rect width="124" height="20" rx="4" fill="#0B192E"/><path d="M124 0h6v20h-6z" fill="#0E7A48"/>
+  <g text-anchor="middle" dominant-baseline="central" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" font-weight="700" letter-spacing="0">
+    <text x="62.0" y="10" fill="#FFFFFF">Hardware Verified</text>
+    <text x="209.0" y="10" fill="#FFFFFF">Galaxy S10+ (beyond2lte)</text>
+  </g>
+</svg>

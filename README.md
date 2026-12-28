@@ -9,13 +9,13 @@
 <p align="center"><b>Phone-to-Phone USB OTG &amp; Browser WebUSB Android OS Installer — 638+ Phones across 56 OEMs, 2,722+ Builds across 15 Official OS Ecosystems, &lt;15ms Sharded Edge Catalog, Android Sparse Fastboot &amp; OPFS Zero-RAM Streaming.</b></p>
 
 <p align="center">
-  <a href="https://github.com/muhib-karim/universal-android-flasher/releases/latest"><img src="https://img.shields.io/badge/Download-v2.2.2%20APK-F6B13E?style=for-the-badge&logo=android&logoColor=071222&labelColor=0B192E" alt="Download v2.2.2 Signed APK"></a>
-  <a href="https://muhib-karim.github.io/universal-android-flasher/"><img src="https://img.shields.io/badge/WebUSB-Launch%20Web%20Flasher-34D399?style=for-the-badge&logo=googlechrome&logoColor=071222&labelColor=0B192E" alt="Launch Live WebUSB Flasher"></a>
-  <a href="SAFETY-AND-REGIONS.md"><img src="https://img.shields.io/badge/Guide-Safety%20%26%20Regions-3B82F6?style=for-the-badge&logo=shield&logoColor=white&labelColor=0B192E" alt="Regional and Brand Safety Manual"></a>
+  <a href="https://github.com/muhib-karim/universal-android-flasher/releases/latest"><img src="docs/badge-download-v2-2-2-apk.svg" alt="Download v2.2.2 Signed APK"></a>
+  <a href="https://muhib-karim.github.io/universal-android-flasher/"><img src="docs/badge-webusb-launch-web-flasher.svg" alt="Launch Live WebUSB Flasher"></a>
+  <a href="SAFETY-AND-REGIONS.md"><img src="docs/badge-guide-safety-regions.svg" alt="Regional and Brand Safety Manual"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Production-34D399?labelColor=0B192E" alt="Status: Production">
+  <img src="docs/badge-status-production.svg" alt="Status: Production">
   <a href="https://github.com/muhib-karim/universal-android-flasher/releases/latest"><img src="docs/badge-release.svg" alt="Latest release"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/releases"><img src="docs/badge-downloads.svg" alt="Total Downloads"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/releases/latest"><img src="docs/badge-latest-downloads.svg" alt="Latest Release Downloads"></a>
@@ -23,20 +23,20 @@
   <a href="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/ci.yml"><img src="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/pages.yml"><img src="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/pages.yml/badge.svg" alt="WebUSB Site"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/e2e-user-agents.yml"><img src="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/e2e-user-agents.yml/badge.svg" alt="Cloud End-User Agent QA"></a>
-  <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/Hardware_Verified-Galaxy_S10%2B_(beyond2lte)-0E7A48?labelColor=0B192E" alt="Hardware Verified: Galaxy S10+"></a>
+  <a href="COMPATIBILITY.md"><img src="docs/badge-hardware-verified.svg" alt="Hardware Verified: Galaxy S10+"></a>
   <a href="LICENSE"><img src="docs/badge-license.svg" alt="License: Apache-2.0"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/network/members"><img src="docs/badge-forks.svg" alt="GitHub Forks"></a>
-  <a href="https://buymeacoffee.com/muhib.karim"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E" alt="Buy Me a Coffee"></a>
+  <a href="https://buymeacoffee.com/muhib.karim"><img src="docs/badge-buy-me-a-coffee-support.svg" alt="Buy Me a Coffee"></a>
 </p>
 
 <p align="center">
   <b>Every release ships everywhere — automatically.</b><br/>
-  <a href="https://muhib-karim.github.io/universal-android-flasher/obtainium.json"><img src="https://img.shields.io/badge/Obtainium-live-22C58B?style=for-the-badge&labelColor=0B192E" alt="Obtainium live config"></a>
-  <a href="https://komistore.app/"><img src="https://img.shields.io/badge/Komi%20Store-discoverable-F6B13E?style=for-the-badge&labelColor=0B192E" alt="Komi Store"></a>
-  <a href="docs/DISTRIBUTION.md"><img src="https://img.shields.io/badge/F--Droid-auto%20MR-22C58B?style=for-the-badge&labelColor=0B192E" alt="F-Droid auto MR"></a>
-  <a href="docs/DISTRIBUTION.md"><img src="https://img.shields.io/badge/IzzyOnDroid-auto%20request-F6B13E?style=for-the-badge&labelColor=0B192E" alt="IzzyOnDroid auto request"></a>
-  <a href="https://muhib-karim.github.io/universal-android-flasher/stores.json"><img src="https://img.shields.io/badge/Channels-stores.json-38BDF8?style=for-the-badge&labelColor=0B192E" alt="stores.json"></a>
-  <a href="docs/DISTRIBUTION.md"><img src="https://img.shields.io/badge/Rule-tag%20push%20%E2%86%92%20every%20store-F59E0B?style=for-the-badge&labelColor=0B192E" alt="Distribution rule"></a>
+  <a href="https://muhib-karim.github.io/universal-android-flasher/obtainium.json"><img src="docs/badge-obtainium-live.svg" alt="Obtainium live config"></a>
+  <a href="https://komistore.app/"><img src="docs/badge-komi-store-discoverable.svg" alt="Komi Store"></a>
+  <a href="docs/DISTRIBUTION.md"><img src="docs/badge-f-droid-auto-mr.svg" alt="F-Droid auto MR"></a>
+  <a href="docs/DISTRIBUTION.md"><img src="docs/badge-izzyondroid-auto-request.svg" alt="IzzyOnDroid auto request"></a>
+  <a href="https://muhib-karim.github.io/universal-android-flasher/stores.json"><img src="docs/badge-channels-stores-json.svg" alt="stores.json"></a>
+  <a href="docs/DISTRIBUTION.md"><img src="docs/badge-rule-tag-push-every-store.svg" alt="Distribution rule"></a>
 </p>
 
 <p align="center">
