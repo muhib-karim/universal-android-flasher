@@ -101,7 +101,6 @@ def render_badge(label: str, value: str, label_color: str, value_color: str) -> 
 def render_badges(metrics: dict, label_color: str = "#0B192E") -> dict[str, str]:
     return {
         "badge-release.svg": render_badge("Latest release", str(metrics["latest_tag"]), label_color, "#F6B13E"),
-        "badge-downloads.svg": render_badge("Total Downloads", compact(int(metrics["total_downloads"])), label_color, "#38BDF8"),
         "badge-latest-downloads.svg": render_badge("Latest Downloads", compact(int(metrics.get("latest_downloads") or 0)), label_color, "#34D399"),
         "badge-stars.svg": render_badge("Stars", f"{int(metrics.get('stars') or 0):,}", label_color, "#F6B13E"),
         "badge-forks.svg": render_badge("Forks", f"{int(metrics.get('forks') or 0):,}", label_color, "#38BDF8"),
