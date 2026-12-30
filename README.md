@@ -17,7 +17,7 @@
 <p align="center">
   <img src="docs/badge-status-production.svg" alt="Status: Production">
   <a href="https://github.com/muhib-karim/universal-android-flasher/releases/latest"><img src="docs/badge-release.svg" alt="Latest release"></a>
-  <a href="https://github.com/muhib-karim/universal-android-flasher/releases"><img src="docs/badge-downloads.svg" alt="Total Downloads"></a>
+  <a href="https://github.com/muhib-karim/universal-android-flasher/releases"><img src="https://badge-service.ai-dev-2024.workers.dev/muhib-karim/universal-android-flasher.svg" alt="Total downloads"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/releases/latest"><img src="docs/badge-latest-downloads.svg" alt="Latest Release Downloads"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/stargazers"><img src="docs/badge-stars.svg" alt="GitHub Stars"></a>
   <a href="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/ci.yml"><img src="https://github.com/muhib-karim/universal-android-flasher/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
